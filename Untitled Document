@@ -1,0 +1,9 @@
+# Using npm
+npm install -g @opencode/cli
+
+# Using Bun
+bun install -g --trust @opencode/cli
+
+# Using pnpm
+pnpm add -g --allow-build=@opencode/cli @opencode/cli
+
